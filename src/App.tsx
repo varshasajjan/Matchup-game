@@ -1,4 +1,4 @@
-import { TOPICS, BLITZ_SECONDS, getDailyTopicIdx } from '@/data/topics'
+import { TOPICS, getDailyTopicIdx } from '@/data/topics'
 import { useGame } from '@/hooks/useGame'
 import Tile from '@/components/Tile'
 import BlitzBar from '@/components/BlitzBar'
